@@ -1,8 +1,8 @@
 {
   "protocol_version": "1.0",
   "export_id": "day-175",
-  "history_version": 3,
-  "exported_at": "2026-12-14T15:38:11.407135Z",
+  "history_version": 4,
+  "exported_at": "2026-12-15T07:39:56.115064Z",
   "date": "2026-12-13",
   "day_number": 175,
   "provenance": {
@@ -10,13 +10,16 @@
     "confidence": "high",
     "notes": "数据来自训记 Open API；膳食纤维按 0 g，净碳水按总碳水；TDEE 为估算值。"
   },
-  "body": null,
+  "body": {
+    "weight_kg": 81.5,
+    "notes": "训记 Open API 身体数据。"
+  },
   "daily_log": {
     "is_training_day": true,
     "workout_type": "有氧",
     "calories_in": null,
-    "tdee": 2310.0,
-    "calorie_balance": -2310.0,
+    "tdee": 2340.0,
+    "calorie_balance": -2340.0,
     "protein_g": null,
     "total_carbs_g": null,
     "fiber_g": 0,
@@ -25,7 +28,7 @@
     "steps": null,
     "active_energy_kcal": 450.0,
     "active_energy_source": "estimated",
-    "notes": "膳食纤维暂按 0 g；净碳水按总碳水计算；BMR≈1856（Katch-McArdle，按当日体重与最近体脂）。TDEE 的活动部分按训练容量估算 450 kcal（584 + 0.01×容量，由 58 天全天实测拟合）；未手工录入实测值。"
+    "notes": "膳食纤维暂按 0 g；净碳水按总碳水计算；BMR≈1888（Katch-McArdle，按当日体重与最近体脂）。TDEE 的活动部分按训练容量估算 450 kcal（584 + 0.01×容量，由 58 天全天实测拟合）；未手工录入实测值。"
   },
   "nutrition": [],
   "workout": {
