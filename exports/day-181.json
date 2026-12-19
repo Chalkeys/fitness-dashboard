@@ -1,8 +1,8 @@
 {
   "protocol_version": "1.0",
   "export_id": "day-181",
-  "history_version": 2,
-  "exported_at": "2026-12-19T06:11:45.886940Z",
+  "history_version": 4,
+  "exported_at": "2026-12-19T15:29:16.642416Z",
   "date": "2026-12-19",
   "day_number": 181,
   "provenance": {
@@ -14,14 +14,14 @@
   "daily_log": {
     "is_training_day": true,
     "workout_type": "腿2",
-    "calories_in": 897.7,
+    "calories_in": 2020.8450000000003,
     "tdee": 2760.0,
-    "calorie_balance": -1862.3,
-    "protein_g": 46.900000000000006,
-    "total_carbs_g": 91.80000000000001,
+    "calorie_balance": -739.15,
+    "protein_g": 90.765,
+    "total_carbs_g": 246.18,
     "fiber_g": 0,
-    "net_carbs_g": 91.80000000000001,
-    "fat_g": 38.1,
+    "net_carbs_g": 246.18,
+    "fat_g": 74.785,
     "steps": null,
     "active_energy_kcal": 885.3,
     "active_energy_source": "estimated",
@@ -59,13 +59,109 @@
       "net_carbs_g": 4.5,
       "fat_g": 0.0,
       "notes": "训记 API 营养快照；纤维未由接口返回。"
+    },
+    {
+      "entry_id": "D181_XJ003",
+      "meal_type": "noon",
+      "food_name": "金粒门 薯球脆脆",
+      "brand": null,
+      "amount": 35.0,
+      "unit": "g",
+      "servings": null,
+      "calories": 578.7,
+      "protein_g": 5.9,
+      "total_carbs_g": 50.8,
+      "fiber_g": 0,
+      "net_carbs_g": 50.8,
+      "fat_g": 39.1,
+      "notes": "训记 API 营养快照；纤维未由接口返回。"
+    },
+    {
+      "entry_id": "D181_XJ004",
+      "meal_type": "noon",
+      "food_name": "车厘子",
+      "brand": null,
+      "amount": 200.0,
+      "unit": "g",
+      "servings": null,
+      "calories": 74.2,
+      "protein_g": 1.1,
+      "total_carbs_g": 17.0,
+      "fiber_g": 0,
+      "net_carbs_g": 17.0,
+      "fat_g": 0.2,
+      "notes": "训记 API 营养快照；纤维未由接口返回。"
+    },
+    {
+      "entry_id": "D181_XJ005",
+      "meal_type": "noon",
+      "food_name": "司马大厨 韭菜虾仁水饺",
+      "brand": null,
+      "amount": 300.0,
+      "unit": "g",
+      "servings": null,
+      "calories": 187.5,
+      "protein_g": 7.4,
+      "total_carbs_g": 23.5,
+      "fiber_g": 0,
+      "net_carbs_g": 23.5,
+      "fat_g": 7.1,
+      "notes": "训记 API 营养快照；纤维未由接口返回。"
+    },
+    {
+      "entry_id": "D181_XJ006",
+      "meal_type": "night",
+      "food_name": "车厘子",
+      "brand": null,
+      "amount": 100.0,
+      "unit": "g",
+      "servings": null,
+      "calories": 74.2,
+      "protein_g": 1.1,
+      "total_carbs_g": 17.0,
+      "fiber_g": 0,
+      "net_carbs_g": 17.0,
+      "fat_g": 0.2,
+      "notes": "训记 API 营养快照；纤维未由接口返回。"
+    },
+    {
+      "entry_id": "D181_XJ007",
+      "meal_type": "night",
+      "food_name": "虾",
+      "brand": null,
+      "amount": 100.0,
+      "unit": "g",
+      "servings": null,
+      "calories": 71.6,
+      "protein_g": 15.6,
+      "total_carbs_g": 0.5,
+      "fiber_g": 0,
+      "net_carbs_g": 0.5,
+      "fat_g": 0.8,
+      "notes": "训记 API 营养快照；纤维未由接口返回。"
+    },
+    {
+      "entry_id": "D181_XJ008",
+      "meal_type": "night",
+      "food_name": "蓝莓",
+      "brand": null,
+      "amount": 100.0,
+      "unit": "g",
+      "servings": null,
+      "calories": 63.9,
+      "protein_g": 0.7,
+      "total_carbs_g": 14.6,
+      "fiber_g": 0,
+      "net_carbs_g": 14.6,
+      "fat_g": 0.3,
+      "notes": "训记 API 营养快照；纤维未由接口返回。"
     }
   ],
   "workout": {
     "session_id": "day-181-xunji",
     "workout_name": "腿2",
     "workout_type": "腿2",
-    "duration_minutes": 161.2,
+    "duration_minutes": 186.6,
     "active_energy_kcal": null,
     "apple_health_workout_kcal": null,
     "notes": "训练动作来自训记 API；有氧消耗取 sets[].metrics.calories。课次 note 的 calorie 值为苹果健康训练时段消耗，仅记录不参与计算。",
@@ -238,7 +334,7 @@
             "rir": null,
             "distance": null,
             "duration_seconds": null,
-            "notes": "未完成组"
+            "notes": null
           },
           {
             "set_number": 3,
@@ -247,7 +343,7 @@
             "rir": null,
             "distance": null,
             "duration_seconds": null,
-            "notes": "未完成组"
+            "notes": null
           }
         ]
       },
@@ -358,7 +454,7 @@
             "rir": null,
             "distance": null,
             "duration_seconds": null,
-            "notes": "未完成组"
+            "notes": null
           },
           {
             "set_number": 3,
@@ -367,7 +463,7 @@
             "rir": null,
             "distance": null,
             "duration_seconds": null,
-            "notes": "未完成组"
+            "notes": null
           }
         ]
       }
