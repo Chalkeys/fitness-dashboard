@@ -1,8 +1,8 @@
 {
   "protocol_version": "1.0",
   "export_id": "day-191",
-  "history_version": 2,
-  "exported_at": "2026-12-29T08:19:59.466556Z",
+  "history_version": 4,
+  "exported_at": "2026-12-29T18:01:13.208488Z",
   "date": "2026-12-29",
   "day_number": 191,
   "provenance": {
@@ -17,25 +17,170 @@
   "daily_log": {
     "is_training_day": true,
     "workout_type": "腿1",
-    "calories_in": null,
-    "tdee": 2680.0,
-    "calorie_balance": -2680.0,
-    "protein_g": null,
-    "total_carbs_g": null,
+    "calories_in": 1386.73,
+    "tdee": 2690.0,
+    "calorie_balance": -1303.27,
+    "protein_g": 82.71000000000001,
+    "total_carbs_g": 188.79999999999998,
     "fiber_g": 0,
-    "net_carbs_g": 0,
-    "fat_g": null,
+    "net_carbs_g": 188.79999999999998,
+    "fat_g": 33.41,
     "steps": null,
-    "active_energy_kcal": 805.6,
+    "active_energy_kcal": 818.1,
     "active_energy_source": "estimated",
-    "notes": "膳食纤维暂按 0 g；净碳水按总碳水计算；BMR≈1872（Katch-McArdle，按当日体重与最近体脂）。TDEE 的活动部分按训练容量估算 806 kcal（584 + 0.01×容量，由 58 天全天实测拟合）；未手工录入实测值。"
+    "notes": "膳食纤维暂按 0 g；净碳水按总碳水计算；BMR≈1872（Katch-McArdle，按当日体重与最近体脂）。TDEE 的活动部分按训练容量估算 818 kcal（584 + 0.01×容量，由 58 天全天实测拟合）；未手工录入实测值。"
   },
-  "nutrition": [],
+  "nutrition": [
+    {
+      "entry_id": "D191_XJ001",
+      "meal_type": "morning",
+      "food_name": "Oarmilk吾岛 吾岛零脂无蔗糖希腊酸奶",
+      "brand": null,
+      "amount": 300.0,
+      "unit": "g",
+      "servings": null,
+      "calories": 62.0,
+      "protein_g": 11.0,
+      "total_carbs_g": 4.5,
+      "fiber_g": 0,
+      "net_carbs_g": 4.5,
+      "fat_g": 0.0,
+      "notes": "训记 API 营养快照；纤维未由接口返回。"
+    },
+    {
+      "entry_id": "D191_XJ002",
+      "meal_type": "morning",
+      "food_name": "烤红薯",
+      "brand": null,
+      "amount": 180.0,
+      "unit": "g",
+      "servings": null,
+      "calories": 92.6,
+      "protein_g": 2.0,
+      "total_carbs_g": 20.7,
+      "fiber_g": 0,
+      "net_carbs_g": 20.7,
+      "fat_g": 0.2,
+      "notes": "训记 API 营养快照；纤维未由接口返回。"
+    },
+    {
+      "entry_id": "D191_XJ003",
+      "meal_type": "morning",
+      "food_name": "鸡蛋",
+      "brand": null,
+      "amount": 55.0,
+      "unit": "g",
+      "servings": null,
+      "calories": 143.6,
+      "protein_g": 12.4,
+      "total_carbs_g": 1.0,
+      "fiber_g": 0,
+      "net_carbs_g": 1.0,
+      "fat_g": 10.0,
+      "notes": "训记 API 营养快照；纤维未由接口返回。"
+    },
+    {
+      "entry_id": "D191_XJ004",
+      "meal_type": "noon",
+      "food_name": "米饭",
+      "brand": null,
+      "amount": 300.0,
+      "unit": "g",
+      "servings": null,
+      "calories": 126.3,
+      "protein_g": 2.7,
+      "total_carbs_g": 28.2,
+      "fiber_g": 0,
+      "net_carbs_g": 28.2,
+      "fat_g": 0.3,
+      "notes": "训记 API 营养快照；纤维未由接口返回。"
+    },
+    {
+      "entry_id": "D191_XJ005",
+      "meal_type": "noon",
+      "food_name": "大希地 鸡排鸡胸肉",
+      "brand": null,
+      "amount": 125.0,
+      "unit": "g",
+      "servings": null,
+      "calories": 116.8,
+      "protein_g": 13.4,
+      "total_carbs_g": 12.2,
+      "fiber_g": 0,
+      "net_carbs_g": 12.2,
+      "fat_g": 1.6,
+      "notes": "训记 API 营养快照；纤维未由接口返回。"
+    },
+    {
+      "entry_id": "D191_XJ006",
+      "meal_type": "noon",
+      "food_name": "王老大 肘子",
+      "brand": null,
+      "amount": 50.0,
+      "unit": "g",
+      "servings": null,
+      "calories": 271.5,
+      "protein_g": 21.4,
+      "total_carbs_g": 6.2,
+      "fiber_g": 0,
+      "net_carbs_g": 6.2,
+      "fat_g": 17.9,
+      "notes": "训记 API 营养快照；纤维未由接口返回。"
+    },
+    {
+      "entry_id": "D191_XJ007",
+      "meal_type": "night",
+      "food_name": "车厘子",
+      "brand": null,
+      "amount": 100.0,
+      "unit": "g",
+      "servings": null,
+      "calories": 74.2,
+      "protein_g": 1.1,
+      "total_carbs_g": 17.0,
+      "fiber_g": 0,
+      "net_carbs_g": 17.0,
+      "fat_g": 0.2,
+      "notes": "训记 API 营养快照；纤维未由接口返回。"
+    },
+    {
+      "entry_id": "D191_XJ008",
+      "meal_type": "night",
+      "food_name": "蓝莓",
+      "brand": null,
+      "amount": 100.0,
+      "unit": "g",
+      "servings": null,
+      "calories": 63.9,
+      "protein_g": 0.7,
+      "total_carbs_g": 14.6,
+      "fiber_g": 0,
+      "net_carbs_g": 14.6,
+      "fat_g": 0.3,
+      "notes": "训记 API 营养快照；纤维未由接口返回。"
+    },
+    {
+      "entry_id": "D191_XJ009",
+      "meal_type": "night",
+      "food_name": "碧根果",
+      "brand": null,
+      "amount": 20.0,
+      "unit": "g",
+      "servings": null,
+      "calories": 781.6,
+      "protein_g": 9.7,
+      "total_carbs_g": 14.7,
+      "fiber_g": 0,
+      "net_carbs_g": 14.7,
+      "fat_g": 76.0,
+      "notes": "训记 API 营养快照；纤维未由接口返回。"
+    }
+  ],
   "workout": {
     "session_id": "day-191-xunji",
     "workout_name": "腿1",
     "workout_type": "腿1",
-    "duration_minutes": 9.1,
+    "duration_minutes": 176.4,
     "active_energy_kcal": null,
     "apple_health_workout_kcal": null,
     "notes": "训练动作来自训记 API；有氧消耗取 sets[].metrics.calories。课次 note 的 calorie 值为苹果健康训练时段消耗，仅记录不参与计算。",
@@ -79,7 +224,7 @@
             "rir": null,
             "distance": null,
             "duration_seconds": null,
-            "notes": "未完成组"
+            "notes": null
           },
           {
             "set_number": 5,
@@ -88,25 +233,25 @@
             "rir": null,
             "distance": null,
             "duration_seconds": null,
-            "notes": "未完成组"
+            "notes": null
           },
           {
             "set_number": 6,
-            "weight": 105.0,
-            "reps": 8,
-            "rir": null,
-            "distance": null,
-            "duration_seconds": null,
-            "notes": "未完成组"
-          },
-          {
-            "set_number": 7,
             "weight": 105.0,
             "reps": 10,
             "rir": null,
             "distance": null,
             "duration_seconds": null,
-            "notes": "未完成组"
+            "notes": null
+          },
+          {
+            "set_number": 7,
+            "weight": 110.0,
+            "reps": 10,
+            "rir": null,
+            "distance": null,
+            "duration_seconds": null,
+            "notes": null
           }
         ]
       },
@@ -122,7 +267,7 @@
             "rir": null,
             "distance": null,
             "duration_seconds": null,
-            "notes": "未完成组"
+            "notes": null
           },
           {
             "set_number": 2,
@@ -131,7 +276,7 @@
             "rir": null,
             "distance": null,
             "duration_seconds": null,
-            "notes": "未完成组"
+            "notes": null
           },
           {
             "set_number": 3,
@@ -140,7 +285,7 @@
             "rir": null,
             "distance": null,
             "duration_seconds": null,
-            "notes": "未完成组"
+            "notes": null
           }
         ]
       },
@@ -151,30 +296,30 @@
         "sets": [
           {
             "set_number": 1,
-            "weight": 22.5,
+            "weight": 25.0,
             "reps": 12,
             "rir": null,
             "distance": null,
             "duration_seconds": null,
-            "notes": "未完成组"
+            "notes": null
           },
           {
             "set_number": 2,
-            "weight": 22.5,
+            "weight": 25.0,
             "reps": 12,
             "rir": null,
             "distance": null,
             "duration_seconds": null,
-            "notes": "未完成组"
+            "notes": null
           },
           {
             "set_number": 3,
-            "weight": 22.5,
+            "weight": 25.0,
             "reps": 12,
             "rir": null,
             "distance": null,
             "duration_seconds": null,
-            "notes": "未完成组"
+            "notes": null
           }
         ]
       },
@@ -186,20 +331,20 @@
           {
             "set_number": 1,
             "weight": 90.0,
-            "reps": 10,
+            "reps": 15,
             "rir": null,
             "distance": null,
             "duration_seconds": null,
-            "notes": "未完成组"
+            "notes": null
           },
           {
             "set_number": 2,
             "weight": 90.0,
-            "reps": 10,
+            "reps": 15,
             "rir": null,
             "distance": null,
             "duration_seconds": null,
-            "notes": "未完成组"
+            "notes": null
           },
           {
             "set_number": 3,
@@ -208,7 +353,7 @@
             "rir": null,
             "distance": null,
             "duration_seconds": null,
-            "notes": "未完成组"
+            "notes": null
           }
         ]
       },
@@ -224,7 +369,7 @@
             "rir": null,
             "distance": null,
             "duration_seconds": null,
-            "notes": "未完成组"
+            "notes": null
           },
           {
             "set_number": 2,
@@ -233,7 +378,7 @@
             "rir": null,
             "distance": null,
             "duration_seconds": null,
-            "notes": "未完成组"
+            "notes": null
           },
           {
             "set_number": 3,
@@ -242,7 +387,7 @@
             "rir": null,
             "distance": null,
             "duration_seconds": null,
-            "notes": "未完成组"
+            "notes": null
           },
           {
             "set_number": 4,
@@ -251,7 +396,7 @@
             "rir": null,
             "distance": null,
             "duration_seconds": null,
-            "notes": "未完成组"
+            "notes": null
           }
         ]
       },
@@ -267,7 +412,7 @@
             "rir": null,
             "distance": null,
             "duration_seconds": null,
-            "notes": "未完成组"
+            "notes": null
           },
           {
             "set_number": 2,
@@ -276,7 +421,7 @@
             "rir": null,
             "distance": null,
             "duration_seconds": null,
-            "notes": "未完成组"
+            "notes": null
           },
           {
             "set_number": 3,
@@ -285,7 +430,7 @@
             "rir": null,
             "distance": null,
             "duration_seconds": null,
-            "notes": "未完成组"
+            "notes": null
           }
         ]
       },
@@ -301,7 +446,7 @@
             "rir": null,
             "distance": null,
             "duration_seconds": null,
-            "notes": "未完成组"
+            "notes": null
           },
           {
             "set_number": 2,
@@ -310,7 +455,7 @@
             "rir": null,
             "distance": null,
             "duration_seconds": null,
-            "notes": "未完成组"
+            "notes": null
           },
           {
             "set_number": 3,
@@ -319,7 +464,7 @@
             "rir": null,
             "distance": null,
             "duration_seconds": null,
-            "notes": "未完成组"
+            "notes": null
           }
         ]
       }
