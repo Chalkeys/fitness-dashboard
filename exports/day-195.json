@@ -1,8 +1,8 @@
 {
   "protocol_version": "1.0",
   "export_id": "day-195",
-  "history_version": 2,
-  "exported_at": "2027-01-02T07:44:40.272205Z",
+  "history_version": 4,
+  "exported_at": "2027-01-02T16:55:38.155893Z",
   "date": "2027-01-02",
   "day_number": 195,
   "provenance": {
@@ -129,7 +129,7 @@
     "session_id": "day-195-xunji",
     "workout_name": "腿2",
     "workout_type": "腿2",
-    "duration_minutes": 148.7,
+    "duration_minutes": 188.3,
     "active_energy_kcal": null,
     "apple_health_workout_kcal": null,
     "notes": "训练动作来自训记 API；有氧消耗取 sets[].metrics.calories。课次 note 的 calorie 值为苹果健康训练时段消耗，仅记录不参与计算。",
@@ -374,6 +374,24 @@
           },
           {
             "set_number": 4,
+            "weight": 0.0,
+            "reps": 15,
+            "rir": null,
+            "distance": null,
+            "duration_seconds": null,
+            "notes": null
+          },
+          {
+            "set_number": 5,
+            "weight": 0.0,
+            "reps": 15,
+            "rir": null,
+            "distance": null,
+            "duration_seconds": null,
+            "notes": null
+          },
+          {
+            "set_number": 6,
             "weight": 0.0,
             "reps": 15,
             "rir": null,
